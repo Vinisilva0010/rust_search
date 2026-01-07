@@ -1,0 +1,10 @@
+[package]
+name = "rust_search"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+colored = "2.0"
+# anyhow é ótimo para lidar com erros de forma profissional
+anyhow = "1.0"

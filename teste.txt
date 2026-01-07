@@ -1,0 +1,5 @@
+Rust é muito rápido.
+Eu quero ser uma referência em Rust.
+WebAssembly é o futuro.
+O compilador de Rust é meu amigo.
+Referência é o meu objetivo.
